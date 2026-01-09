@@ -1,0 +1,54 @@
+/* Dashboard.css */
+.parking-container {
+    font-family: 'Segoe UI', system-ui, -apple-system, sans-serif;
+    background-color: #f8f9fa;
+    min-height: 100vh;
+}
+
+.slot {
+    width: 90px;
+    height: 70px;
+    border-radius: 8px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: bold;
+    font-size: 0.85rem;
+    transition: all 0.3s ease;
+    border: 2px solid #dee2e6;
+}
+
+.slot.free {
+    background-color: #ffffff;
+    color: #6c757d;
+}
+
+.slot.occupied {
+    background-color: #cfe2ff;
+    color: #084298;
+    border-color: #b6d4fe;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.05);
+    cursor: pointer;
+}
+
+.slot:hover {
+    transform: translateY(-3px);
+}
+
+.card {
+    border-radius: 12px;
+    transition: box-shadow 0.3s ease;
+}
+
+.card:hover {
+    box-shadow: 0 8px 15px rgba(0,0,0,0.1) !important;
+}
+
+.icon-circle {
+    width: 45px;
+    height: 45px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
